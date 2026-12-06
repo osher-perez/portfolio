@@ -193,6 +193,52 @@ header p {
     outline-offset: 3px;
 }
 
+/* Theme Toggle Button */
+#theme-toggle {
+    margin-top: 15px;
+    padding: 8px 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f3f4f6;
+    color: #111;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background-color: #111827;
+    color: #f9fafb;
+}
+
+body.dark-mode .container {
+    background-color: #1f2937;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode header h1,
+body.dark-mode section h2,
+body.dark-mode .project-card h3 {
+    color: #181819;
+}
+
+body.dark-mode header p,
+body.dark-mode .project-card p,
+body.dark-mode .project-card .tech-stack {
+    color: #d1d5db;
+}
+
+body.dark-mode .project-card {
+    background-color: #111827;
+    border-color: #374151;
+}
+
+body.dark-mode #theme-toggle {
+    background-color: #374151;
+    color: #f9fafb;
+    border-color: #4b5563;
+}
+
 @media (max-width: 640px) {
     body {
         padding: 24px 16px;
